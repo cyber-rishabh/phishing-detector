@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-dark-50 via-white to-primary-50;
+    @apply text-dark-900;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 to-purple-600 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800;
+    @apply text-white font-semibold py-3 px-6 rounded-xl;
+    @apply transition-all duration-200 transform hover:scale-105;
+    @apply shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/80 backdrop-blur-sm border border-primary-200;
+    @apply text-primary-700 font-semibold py-3 px-6 rounded-xl;
+    @apply transition-all duration-200 hover:bg-primary-50;
+    @apply shadow-md hover:shadow-lg;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-xl;
+    @apply focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+    @apply transition-all duration-200;
+    @apply bg-white/80 backdrop-blur-sm;
+  }
+  
+  .risk-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .risk-safe {
+    @apply bg-success-100 text-success-800;
+  }
+  
+  .risk-low {
+    @apply bg-warning-100 text-warning-800;
+  }
+  
+  .risk-medium {
+    @apply bg-orange-100 text-orange-800;
+  }
+  
+  .risk-high {
+    @apply bg-danger-100 text-danger-800;
+  }
+  
+  .risk-critical {
+    @apply bg-red-900 text-white;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
